@@ -1,5 +1,3 @@
-# Getting started with Roster Rosie
-
 > *"Who's running standup today? Any volunteers?.. [crickets]"*
 
 > *"Anyone remembers who's driving the retro today? Let's have a look at the roster... [painfully long pause]... Does anyone have a link to the roster handy? I can't seem to locate it..."*
