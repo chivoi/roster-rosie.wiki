@@ -1,5 +1,3 @@
-# Get all team members
-
 This endpoint is called to display all [Team Members](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#team-member) on the current [Roster](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#roster).
 
 ```bash
