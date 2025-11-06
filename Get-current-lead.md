@@ -68,3 +68,8 @@ HTTP/1.1 200 OK
 
 "Walter Goggins"
 ```
+## Troubleshooting
+
+### 400 Bad Request
+
+This means that your request URL might be malformed and/or incomplete. Check the URL and make sure you have specified the event you are requesting a lead for: `/api/current-lead/standup` or `/api/current-lead/retro`. This page also has [code examples](`#example-request`) for select languages.
