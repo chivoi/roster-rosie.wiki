@@ -82,6 +82,8 @@ HTTP/1.1 200 OK
 
 ```
 
+## Troubleshooting
+
 ### 400 Bad Request
 
 This likely means that either your request URL is malformed, or the content type of the request body is incorrect.
