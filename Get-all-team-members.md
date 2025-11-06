@@ -1,5 +1,7 @@
 # Get all team members
 
+This endpoint is called to display all [Team Members](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#team-member) on the current [Roster](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#roster).
+
 ```bash
 GET /api/all-team-member
 ```
@@ -59,9 +61,9 @@ GET /api/all-team-member
 
 ## Example response
 
-The successful response will have a `200 OK` response code and a JSON body containing the team [Roster](link):
+The successful response will have a `200 OK` response code and a JSON body containing the team [Roster](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#roster):
 
-```json
+```bash
 HTTP/1.1 200 OK
 Content-type: application/json
 
