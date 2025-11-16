@@ -94,7 +94,7 @@ Please refer to [code examples](#example-request) for request examples in select
 
 ### 422 Unprocessable Entity
 
-This may means that your request body looks good, but the data in it is incorrect. Make sure that your request body contains a valid and [supported event type](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#supported-events):
+This may mean that your request body looks good, but the data in it is incorrect. Make sure that your request body contains a valid and [supported event type](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#supported-events):
 ```javascript
 {
   "event": "standup" // or "retro"
