@@ -1,4 +1,4 @@
-This is a test/development endpoint that is called to get the name of the next lead for the given [Event](link).
+This is a test/development endpoint that is called to get the name of the next lead for the given [Event](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#events).
 
 ```bash
 GET /api/next-lead/{event}
@@ -72,4 +72,4 @@ HTTP/1.1 200 OK
 
 ### 400 Bad Request
 
-This means that your request URL might be malformed and/or incomplete. Check the URL and make sure you have specified the event you are requesting a lead for: `/api/next-lead/standup` or `/api/next-lead/retro`. This page also has [code examples](`#example-request`) for select languages.
+This means that your request URL might be malformed and/or incomplete. Check the URL and make sure you have specified the event you are requesting a lead for: `/api/next-lead/standup` or `/api/next-lead/retro`. Please refer to [code examples](#example-request) for request examples in select languages.
