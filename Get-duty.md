@@ -52,7 +52,7 @@ GET /api/duty/{event}
       .then(response => {
         console.log(JSON.stringify(response.data));
       })
-      .catch(e => {
+      .catch(error => {
         console.log(error);
     });
   ```
@@ -61,7 +61,7 @@ GET /api/duty/{event}
 
 ## Example response
 
-Successful request will return `200 OK` response code and the [Duty Object](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#duty-object) for your [Event](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#events):
+A successful request will return `200 OK` response code and the [Duty Object](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#duty-object) for your [Event](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#events):
 
 ```bash
 HTTP/1.1 200 OK
