@@ -8,4 +8,4 @@
   * [get next lead](https://github.com/chivoi/roster-rosie/wiki/Get-next-lead)
   * [message Slack](https://github.com/chivoi/roster-rosie/wiki/Message-Slack)
   * [rotate lead to next in line](https://github.com/chivoi/roster-rosie/wiki/Rotate-lead-to-next-in-line)
-  * [update lead by id](https://github.com/chivoi/roster-rosie/wiki/Update-lead)
+  * [update lead by id](https://github.com/chivoi/roster-rosie/wiki/Update-lead-by-ID)
