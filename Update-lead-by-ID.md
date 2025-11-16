@@ -66,7 +66,7 @@ The API takes a body specifying the event that the lead needs to be rotated for,
       .then(response => {
         console.log(JSON.stringify(response.data));
       })
-      .catch(e => {
+      .catch(error => {
         console.log(error);
     });
   ```
@@ -75,7 +75,7 @@ The API takes a body specifying the event that the lead needs to be rotated for,
 
 ## Example response
 
-Successful request will return `200 OK` response code and a confirmation message containing the name of the new current lead (can be used for logging purposes).
+A successful request will return `200 OK` response code and a confirmation message containing the name of the new current lead (can be used for logging purposes).
 
 ```bash
 
