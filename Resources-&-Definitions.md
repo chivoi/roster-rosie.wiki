@@ -1,5 +1,3 @@
-# Resources & Definitions
-
 ## Team member
 
 Team Member is an entity represented by an object containing a team member name and their Slack ID:
@@ -47,11 +45,11 @@ It contains the [Roster](#roster) indices (ids) of the current and the next lead
   }
 ```
 
-Duty Objects come from a Duty Files that are stored and read from the AWS S3 bucket and exist separately for every event.
+Duty Objects come from Duty Files that are stored and read from the AWS S3 bucket and exist separately for each event.
 
 ## Events
 
-Since you are reading docs for this API, you are probably familiar with what Scrum and Scrum ceremonies are. If that is not the case, here is a good place to read about [standups (or saily scrums)](https://www.scrum.org/learning-series/daily-scrum/), [sprint retrospectives](https://www.scrum.org/learning-series/sprint-retrospective/) and the [scrum framework](https://www.scrum.org/learning-series/what-is-scrum/) in general.
+Since you are reading docs for this API, you are probably familiar with what Scrum and Scrum ceremonies are. If that is not the case, here is a good place to read about [standups (or daily scrums)](https://www.scrum.org/learning-series/daily-scrum/), [sprint retrospectives](https://www.scrum.org/learning-series/sprint-retrospective/) and the [scrum framework](https://www.scrum.org/learning-series/what-is-scrum/) in general.
 
 ### Supported events
 
@@ -61,18 +59,18 @@ The 2 event types currently supported are: a standup (or daily standup or daily 
 
 This API design assumes the following cadence of events:
 
-- **standup**: happens every day of the week. A Team Member on duty will run standups for one whole week, then the duty is passed on to the next Team Member on the Roster.
-- **retro**: happens once a week every other week. A Team Member on duty will run a single retro, then the duty is passed on to the next Team Member on the Roster.
+- **standups** happen every day of the week. A Team Member on duty will run standups for one whole week, then the duty is passed on to the next Team Member on the Roster.
+- **retros** happen once a week every other week. A Team Member on duty will run a single retro, then the duty is passed on to the next Team Member on the Roster.
 
 ## Current VS Next Lead
 
-Current lead is the Team Member that leads current week's standups or the upcoming retrospective. Next lead is the Team Member that comes after them in the Roster.
+Current lead is the Team Member that leads the current week's standups or the upcoming retrospective. Next lead is the Team Member that comes after them in the Roster.
 
 ## Posting messages to Slack channels
 
 ### How Rosie works with Slack webhooks
 
-Roster Rosie can post messages to Slack, however she is only a part of the setup: calling [Message Slack](https://github.com/chivoi/roster-rosie/wiki/Message-Slack) endpoint triggers a custom Slack webhook, which does the rest of the work.
+Roster Rosie can post messages to Slack, however she is only a part of the setup: calling the [Message Slack](https://github.com/chivoi/roster-rosie/wiki/Message-Slack) endpoint triggers a custom Slack webhook, which does the rest of the work.
 
 The request body Rosie sends to Slack looks like a [Duty Object](#duty-object) with Slack IDs of the members on duty:
 
@@ -83,10 +81,10 @@ The request body Rosie sends to Slack looks like a [Duty Object](#duty-object) w
 }
 ```
 
-The channel to post messages to, message text and formatting are configured on the Slack side. More information on using Slack webhooks to send messages is available in [Slack Developer docs](https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks/)
+The channel to post messages to, message text and formatting are configured on the Slack side. More information on using Slack webhooks to send messages is available in the [Slack Developer docs](https://docs.slack.dev/messaging/sending-messages-using-incoming-webhooks/)
 
 ### Configuring webhooks
 
-Roster Rosie was built with a single purpose and team in mind, so the Slack channel is not configurable at the moment.
+Roster Rosie was built with a single purpose and a team in mind, so the Slack channel is not configurable at the moment.
 
 However, Slack config comes from the `ENV` object (as `SLACK_WEBHOOK_URL` for standups and `RETRO_SLACK_WEBHOOK_URL` for retros), so if you would like to use the app with your own webhooks, you can configure those variables in your `ENV` object locally or during deployment via your hosting site.
