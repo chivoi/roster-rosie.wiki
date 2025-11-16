@@ -61,7 +61,7 @@ GET /api/current-lead/{event}
 
 ## Example response
 
-Successful request will return `200 OK` response code and the name of the [Team Member](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#team-member) that is the current lead of your [Event](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#events):
+A successful request will return `200 OK` response code and the name of the [Team Member](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#team-member) who is the current lead of your [Event](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#events):
 
 ```bash
 HTTP/1.1 200 OK
