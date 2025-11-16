@@ -12,14 +12,6 @@ The API takes a body specifying the event that the lead needs to be rotated for:
 | :--- | :---: | :---: |:--- |
 | event | yes | string | "standup" or "retro" |
 
-## Request headers (optional)
-
-This is a very simple API, and this endpoint does not require any special headers, but for the sake of demonstration let's pretend it might.
-
-| Name | Type |   Description |
-| :--- | :---:  |:--- |
-| Authorization | string | Bearer token. To learn more about what it is and how to generate it, click this [empty link](empty.link) |
-
 ## Example request
 
 <details>
@@ -42,10 +34,8 @@ This is a very simple API, and this endpoint does not require any special header
 
     # build request
     uri = URI("https://roster-rosie.site.com/api/rotate-lead")
-    token = "Sample-bearer-token"
     json_body = '{"event": "standup"}'
     request = Net::HTTP::Post.new(uri, "Content-Type": "application/json")
-    request["Authorization"] = "Bearer #{token}"
     request.body = json_body
     # send request
     response = Net::HTTP.start uri.hostname, uri.port, use_ssl: true do |http|
@@ -65,8 +55,7 @@ This is a very simple API, and this endpoint does not require any special header
       method: 'post',
       url: 'https://roster-rosie.site.com/api/rotate-lead',
       headers: {
-      'Content-Type': 'application/json',
-      'Authorization': 'Bearer <token-value>',
+      'Content-Type': 'application/json'
       },
       data: {
         event: 'retro',
@@ -95,3 +84,23 @@ HTTP/1.1 200 OK
 "===== The current lead is updated to Aimee Lou Wood ====="
 
 ```
+
+## Troubleshooting
+
+### 400 Bad Request
+
+This likely means that either your request URL is malformed, or the content type of the request body is incorrect.
+* Check the URL and make sure it looks like: `/api/rotate-lead`.
+* Make sure you set the `Content-Type` header to `application/json`.
+
+Please refer to [code examples](#example-request) for request examples in select languages.
+
+### 422 Unprocessable Entity
+
+This may mean that your request body looks good, but the data in it is incorrect. Make sure that your request body contains a valid and [supported event type](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#supported-events):
+```javascript
+{
+  "event": "standup" // or "retro"
+}
+```
+
