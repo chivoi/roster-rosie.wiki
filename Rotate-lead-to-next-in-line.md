@@ -1,12 +1,12 @@
-When the person on duty is not able to lead (for example, out sick for the week), calling the Rotate Lead to Next endpoint is a quick and handy way to move on to the next person in line.
+When the person on duty is not able to lead (for example, out sick for the week), calling the Rotate lead endpoint is a quick and handy way to move on to the next person in line.
 
 ```bash
 POST /api/rotate-lead
 ```
 
-This endpoint rotates the lead duty to the next [Team Member](link) in the [Roster](link) by adding 1 to both current and next lead indices in the [Duty Object](link), for example `{"current": 0, "next": 1}` will become: `{"current": 1, "next": 2}`.
+This endpoint rotates the lead duty to the next [Team Member](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#team-member) in the [Roster](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#roster) by adding 1 to both current and next lead indices in the [Duty Object](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#duty-object), for example `{"current": 0, "next": 1}` will become: `{"current": 1, "next": 2}`.
 
-The API takes a body specifying the event that the lead needs to be rotated for:
+The API takes a body specifying the [Event](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#events) that the lead is to be rotated for:
 
 | Name | Required | Type | Description |
 | :--- | :---: | :---: |:--- |
@@ -19,7 +19,6 @@ The API takes a body specifying the event that the lead needs to be rotated for:
 
   ```bash
   $ curl -X POST  https://roster-rosie.site.com/api/rotate-lead \
-    -H "Authorization: Bearer <your_bearer_token>" \
     -H "Content-Type: application/json" \
     -d '{"event": "standup"}'
   ```
