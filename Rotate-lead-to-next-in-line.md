@@ -65,7 +65,7 @@ The API takes a body specifying the [Event](https://github.com/chivoi/roster-ros
       .then(response => {
         console.log(JSON.stringify(response.data));
       })
-      .catch(e => {
+      .catch(error => {
         console.log(error);
     });
   ```
@@ -74,7 +74,7 @@ The API takes a body specifying the [Event](https://github.com/chivoi/roster-ros
 
 ## Example response
 
-Successful request will return `200 OK` response code and a confirmation message containing the name of the current lead after rotation (can be used for logging purposes).
+A successful request will return `200 OK` response code and a confirmation message containing the name of the current lead after rotation (can be used for logging purposes).
 
 ```bash
 
