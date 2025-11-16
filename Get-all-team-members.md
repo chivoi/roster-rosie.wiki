@@ -59,7 +59,7 @@ GET /api/all-team-members
 
 ## Example response
 
-The successful response will have a `200 OK` response code and a JSON body containing the team [Roster](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#roster):
+A successful response will have a `200 OK` response code and a JSON body containing the team [Roster](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#roster):
 
 ```bash
 HTTP/1.1 200 OK
