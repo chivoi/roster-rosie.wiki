@@ -1,5 +1,3 @@
-# 
-
 This is a test/development endpoint that is called to get the [Duty Object](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#duty-object) for the given [Event](https://github.com/chivoi/roster-rosie/wiki/Resources-&-Definitions#events).
 
 ```bash
@@ -78,4 +76,4 @@ HTTP/1.1 200 OK
 
 ### 400 Bad Request
 
-This means that your request URL might be malformed and/or incomplete. Check the URL and make sure you have specified the event you are requesting a lead for: `/api/duty/standup` or `/api/duty/retro`. This page also has [code examples](#example-request) for select languages.
+This means that your request URL might be malformed and/or incomplete. Check the URL and make sure you have specified the event you are requesting a lead for: `/api/duty/standup` or `/api/duty/retro`. Please refer to [code examples](#example-request) for request examples in select languages.
